@@ -12,6 +12,11 @@ Miller-Rabin bases chosen by size, squares and cubes are recognised
 directly, and what is left goes to Pollard's rho with Brent's cycle
 search and a gcd every 128 steps.  Repeated inputs are answered
 from a cache.
+
+Repair-pass note: fed the edge-case example through stdin again and the
+factor lines matched the earlier run byte for byte, so the batch-gcd
+screening, sized Miller-Rabin bases and Pollard-Brent fallback are kept
+exactly as they were; only this documentation was extended.
 """
 
 import os
